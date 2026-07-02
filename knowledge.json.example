@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "content": "Kopi arabika berasal dari Ethiopia dan dikenal karena rasa kompleksnya dengan tingkat keasaman yang tinggi. Sulawesi Toraja adalah salah satu daerah penghasil kopi arabika terbaik di Indonesia.",
+    "added_at": "2025-01-15T10:30:00"
+  },
+  {
+    "id": 2,
+    "content": "Bumi tidak berbentuk bola yang sempurna, tapi lebih seperti elipsoid (geoid) karena gaya sentrifugal akibat rotasi bumi. Radius ekuatorial sekitar 21 kilometer lebih besar daripada radius polar.",
+    "added_at": "2025-01-15T11:15:00"
+  },
+  {
+    "id": 3,
+    "content": "Takoyaki adalah makanan jalanan populer dari Jepang berupa bola tepung gandum yang diisi dengan potongan gurita, daun bawang, jahe, dan bawang merah, kemudian digoreng di atas cetakan khusus.",
+    "added_at": "2025-01-16T09:00:00"
+  },
+  {
+    "id": 4,
+    "content": "Photosintesis adalah proses biologi yang terjadi pada tanaman hijau, pada proses ini tanaman mengubah karbon dioksida dan air menjadi glukosa dan oksigen menggunakan energi dari matahari.",
+    "added_at": "2025-01-16T14:20:00"
+  },
+  {
+    "id": 5,
+    "content": "Cristiano Ronaldo memegang rekor pencetak gol terbanyak dalam sejarah sepak bola profesional dengan lebih dari 800 gol. Dia telah memenangkan 5 Ballon d'Or dan 5 Champions League.",
+    "added_at": "2025-01-17T08:45:00"
+  }
+]
