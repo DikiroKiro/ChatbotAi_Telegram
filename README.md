@@ -65,15 +65,7 @@ raka/
 ├── .env.example                    # Template .env
 └── requirements.txt                # Dependencies
 ```
-
----
-
-## 🔒 Keamanan
-
-- **JANGAN** commit file `.env` ke GitHub!
-- File ini sudah di `.gitignore`
-- Knowledge base tersimpan di `knowledge.json` (boleh di-commit karena hanya berisi info umum)
-
+` 
 ---
 
 ## 📝 Contoh Knowledge Base
