@@ -65,7 +65,6 @@ raka/
 ├── .env.example                    # Template .env
 └── requirements.txt                # Dependencies
 ```
-` 
 ---
 
 ## 📝 Contoh Knowledge Base
