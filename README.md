@@ -88,5 +88,3 @@ Admin bisa menambah info baru lewat Telegram command `/tambah`.
 - JSON file untuk knowledge base
 
 ---
-
-Made with ❤️ by Raka
